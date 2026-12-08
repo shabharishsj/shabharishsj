@@ -22,4 +22,4 @@ Plain JavaScript with no framework or build step, and a test suite that runs in 
 
 ### Languages
 
-C · C++ · Python · JavaScript
+C · C++ · Python
